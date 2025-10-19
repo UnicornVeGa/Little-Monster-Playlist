@@ -6,4 +6,17 @@
     </style>
 
     <style name="Theme.LittleMonsterPlaylist" parent="Base.Theme.LittleMonsterPlaylist" />
+
+
+    <style name="Theme.LittleMonsterPlaylistSplashScreen" parent="Theme.SplashScreen">
+        <!-- Color de fondo -->
+        <item name="windowSplashScreenBackground">@color/background_wine</item>
+        <item name="postSplashScreenTheme">@style/Theme.LittleMonsterPlaylist</item>
+        <!-- Icono o logo que aparece en el centro -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_lady_gaga_splash_screen</item>
+        <item name="windowSplashScreenIconBackgroundColor">#FFFFFF</item>
+
+        <!-- Duración opcional de la animación -->
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+    </style>
 </resources>

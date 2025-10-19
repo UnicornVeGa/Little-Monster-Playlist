@@ -14,12 +14,16 @@ import com.example.littlemonsterplaylist.ui.fragments.SongsListFragment
 import com.example.littlemonsterplaylist.utils.Constants
 import kotlinx.coroutines.launch
 import retrofit2.Retrofit
+import androidx.core.splashscreen.SplashScreen
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+
 
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        val splashScreen = installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         binding = ActivityMainBinding.inflate(layoutInflater)

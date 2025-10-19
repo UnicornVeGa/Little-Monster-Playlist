@@ -4,8 +4,8 @@ import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
+import com.example.littlemonsterplaylist.R
 import com.example.littlemonsterplaylist.data.remote.model.SongDto
-import com.example.littlemonsterplaylist.databinding.ActivityMainBinding
 import com.example.littlemonsterplaylist.databinding.SongElementBinding
 
 class SongViewHolder (
@@ -27,8 +27,8 @@ class SongViewHolder (
         currentItem = song
         binding.tvName.text = song.name
         binding.tvYear.text = song.year
-        binding.tvAlbum.text = song.album
-        binding.tvGenre.text = song.genre
+        binding.tvAlbum.text = binding.root.context.getString(R.string.album_text, song.album)
+        binding.tvGenre.text = binding.root.context.getString(R.string.genero_text, song.genre)
 
         Glide.with(binding.root.context) // Manejo de la imagen con Glide:
             .load(song.imageLink)

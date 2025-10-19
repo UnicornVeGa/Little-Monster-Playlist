@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="white_transparent">#91FFFFFF</color>
+    <color name="background_wine">#5A0001</color>
+    <color name="main_title_white">#F6E8EA</color>
+    <color name="year_creme">#F6E8EA</color>
+    <color name="album_pink">#FAB4D4</color>
+    <color name="genre_yellow">#FBEEC1</color>
 </resources>

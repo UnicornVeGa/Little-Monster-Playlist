@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:background="#141A31"
+    android:background="@color/background_wine"
     tools:context=".ui.fragments.InternetErrorFragment">
 
     <TextView
@@ -12,12 +12,12 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"
-        android:textSize="20sp"
-        android:fontFamily="@font/ubuntu_bold"
-        android:text="Ocurrió un error!"
+        android:textSize="25sp"
+        android:fontFamily="@font/helvetica_lt_std_bold_condensed"
+        android:text="@string/error_title"
         android:layout_marginBottom="30dp"
         app:layout_constraintBottom_toTopOf="@+id/tvErrorMessage"
-        android:textColor="@color/white" />
+        android:textColor="@color/main_title_white" />
     <TextView
         android:id="@+id/tvErrorMessage"
         android:layout_width="match_parent"
@@ -25,21 +25,23 @@
         android:gravity="center"
         android:fontFamily="@font/ubuntu"
         app:layout_constraintTop_toTopOf="@+id/glMiddle"
-        android:textSize="16sp"
-        android:text="No tienes conexión a internet :("
-        android:textColor="@color/white" />
+        android:textSize="18sp"
+        android:text="@string/internet_error_message"
+        android:textColor="@color/main_title_white" />
 
     <Button
         android:id="@+id/btRetry"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Reintentar"
+        android:text="@string/retry"
         app:layout_constraintTop_toBottomOf="@+id/tvErrorMessage"
         app:layout_constraintStart_toStartOf="parent"
         android:layout_marginTop="30dp"
         android:textSize="16sp"
+        android:textStyle="bold"
         android:fontFamily="@font/ubuntu"
-        android:backgroundTint="#1A7ED5"
+        android:textColor="@color/background_wine"
+        android:backgroundTint="@color/genre_yellow"
         app:layout_constraintEnd_toEndOf="parent"/>
 
     <androidx.constraintlayout.widget.Guideline

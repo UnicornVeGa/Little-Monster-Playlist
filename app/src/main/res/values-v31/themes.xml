@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <style name="Theme.LittleMonsterPlaylistSplashScreen" parent="Theme.SplashScreen">
+                <!-- Color de fondo -->
+                <item name="android:windowSplashScreenBackground">@color/background_wine</item>
+                <item name="postSplashScreenTheme">@style/Theme.LittleMonsterPlaylist</item>
+                <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_lady_gaga_splash_screen</item>
+                <item name="android:windowSplashScreenIconBackgroundColor">#FFFFFF</item>
+
+                <!-- Duración opcional de la animación -->
+                <item name="windowSplashScreenAnimationDuration">1000</item>
+        </style>
+</resources>

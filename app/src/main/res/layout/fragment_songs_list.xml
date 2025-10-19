@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#141A31"
+    android:background="@drawable/lady_gaga_background"
     tools:context=".ui.fragments.SongsListFragment">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSongs"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white_transparent" />
 
     <ProgressBar
         android:id="@+id/pbLoading"
@@ -12,14 +19,5 @@
         android:layout_height="50dp"
         android:layout_gravity="center"
         android:indeterminateDrawable="@drawable/loading_anim"
-        android:indeterminateDuration="1000"
-        />
-
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rvSongs"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent">
-
-    </androidx.recyclerview.widget.RecyclerView>
-
+        android:indeterminateDuration="1000" />
 </FrameLayout>

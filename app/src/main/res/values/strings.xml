@@ -2,4 +2,24 @@
     <string name="app_name">Little Monster Playlist</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="year_example">2020</string>
+    <string name="album_example">Album: The album</string>
+    <string name="genre_example">Genre: The song genre</string>
+    <string name="song_title">Song Title</string>
+    <string name="mi_parte_favorita_title">Mi parte favorita</string>
+    <string name="best_part_description_here">Best part description here...</string>
+    <string name="tiene_video_oficial_example">Tiene video oficial: “True”</string>
+    <string name="ir_al_video_buton_example">Ir a la canción</string>
+    <string name="error_title">Ocurrió un error!</string>
+    <string name="server_error_message">Tenemos problemas con nuestro servicio, esto podría demorar un poco.</string>
+    <string name="retry">Reintentar</string>
+    <string name="internet_error_message">No tienes conexión a internet :(</string>
+    <string name="album_text">Álbum - %1$s</string>
+    <string name="genero_text">Género - %1$s</string>
+    <string name="coneection_restored_message">Conexión restaurada</string>
+    <string name="album_text_detail">Álbum: %1$s</string>
+    <string name="year_text_detail">Año de lanzamiento: %1$s</string>
+    <string name="genre_text_detail">Género: %1$s</string>
+    <string name="song_has_off_video">Esta canción sí tiene video oficial :D</string>
+    <string name="song_hasnt_off_video">Esta canción no tiene video oficial</string>
 </resources>
