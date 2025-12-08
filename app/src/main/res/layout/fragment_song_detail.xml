@@ -172,7 +172,17 @@
                                 android:text="@string/ir_al_video_buton_example"
                                 android:backgroundTint="@color/genre_yellow"
                                 android:textColor="@color/background_wine"
-                                android:visibility="visible" />
+                                android:visibility="gone" />
+
+                            <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+                                android:id="@+id/ytpyVideo"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
                         </LinearLayout>
                     </androidx.cardview.widget.CardView>
 

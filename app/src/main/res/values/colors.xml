@@ -3,9 +3,20 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="white_transparent">#91FFFFFF</color>
-    <color name="background_wine">#5A0001</color>
     <color name="main_title_white">#F6E8EA</color>
     <color name="year_creme">#F6E8EA</color>
     <color name="album_pink">#FAB4D4</color>
     <color name="genre_yellow">#FBEEC1</color>
+
+    <color name="orange">#fb6143</color>
+    <color name="dark_green">#1c3a38</color>
+    <color name="background_wine">#5A0001</color>
+    <color name="dark_wine">#400002</color>
+    <color name="darker_wine">#320e12</color>
+    <color name="special_black">#08080a</color>
+    <color name="text_gray">#363636</color>
+    <color name="light_gray">#ababab</color>
+    <color name="title_orange">#951919</color>
+
+
 </resources>

@@ -1,26 +1,24 @@
 package com.example.littlemonsterplaylist
 
 import android.os.Bundle
-import android.util.Log
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import androidx.lifecycle.lifecycleScope
-import com.example.littlemonsterplaylist.data.SongRepository
-import com.example.littlemonsterplaylist.data.remote.RetrofitHelper
 import com.example.littlemonsterplaylist.databinding.ActivityMainBinding
-import com.example.littlemonsterplaylist.ui.fragments.SongsListFragment
-import com.example.littlemonsterplaylist.utils.Constants
-import kotlinx.coroutines.launch
-import retrofit2.Retrofit
-import androidx.core.splashscreen.SplashScreen
-import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import com.example.littlemonsterplaylist.ui.fragments.WelcomeFragment
 
 
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
+
+    private var insetTop = 0
+    private var insetBottom = 0
+    private var insetLeft = 0
+    private var insetRight = 0
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         val splashScreen = installSplashScreen()
@@ -28,15 +26,47 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        supportFragmentManager.addOnBackStackChangedListener {
+            applyDynamicPadding()
+        }
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+
+            insetTop = systemBars.top
+            insetBottom = systemBars.bottom
+            insetLeft = systemBars.left
+            insetRight = systemBars.right
+
+            applyDynamicPadding()
             insets
         }
 
+
         supportFragmentManager.beginTransaction().replace(
             binding.fcvMain.id,
-            SongsListFragment()
+            WelcomeFragment()
         ).commit()
     }
+
+    private fun applyDynamicPadding() {
+        val currentFragment = supportFragmentManager.findFragmentById(binding.fcvMain.id)
+
+        if (currentFragment is WelcomeFragment) {
+            binding.main.setPadding(
+                insetLeft,
+                0,
+                insetRight,
+                insetBottom
+            )
+        } else {
+            binding.main.setPadding(
+                insetLeft,
+                insetTop,
+                insetRight,
+                insetBottom
+            )
+        }
+    }
+
 }

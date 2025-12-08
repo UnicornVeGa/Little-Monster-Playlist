@@ -1,6 +1,7 @@
 package com.example.littlemonsterplaylist.ui.fragments
 
 import android.content.Intent
+import android.content.pm.ActivityInfo
 import android.net.Uri
 import android.os.Bundle
 import androidx.fragment.app.Fragment
@@ -13,6 +14,8 @@ import com.example.littlemonsterplaylist.R
 import com.example.littlemonsterplaylist.application.LittleMonsterPlaylistApp
 import com.example.littlemonsterplaylist.data.SongRepository
 import com.example.littlemonsterplaylist.databinding.FragmentSongDetailBinding
+import com.pierfrancescosoffritti.androidyoutubeplayer.core.player.YouTubePlayer
+import com.pierfrancescosoffritti.androidyoutubeplayer.core.player.listeners.AbstractYouTubePlayerListener
 import kotlinx.coroutines.launch
 import java.io.IOException
 
@@ -50,6 +53,7 @@ class SongDetailFragment : Fragment() {
             try {
                 // Obtención de los detalles de la canción desde la API
                 val songDetail = repository.getSongDetail(songId)
+                val videoId = (songDetail.songLink?.substringAfter('=')).toString()
 
                 binding.tvTitle.text = songDetail.name
                 binding.tvLongDesc.text = songDetail.favPart
@@ -60,18 +64,29 @@ class SongDetailFragment : Fragment() {
                     R.string.song_has_off_video
                 ) else getString(R.string.song_hasnt_off_video)
 
+                /*
                 binding.btnLinkVideo.setOnClickListener {
                     val webpage: Uri = Uri.parse(songDetail.songLink)
                     val intent = Intent(Intent.ACTION_VIEW, webpage)
                     intent.setPackage(null)
                     startActivity(intent)
-                }
+                }*/
 
                 Glide.with(requireActivity())
                     .load(songDetail.imageLink)
                     .into(binding.ivImage)
 
                 binding.linearLayDetails.visibility = View.VISIBLE
+
+                binding.ytpyVideo.addYouTubePlayerListener(
+                    object : AbstractYouTubePlayerListener() {
+                        override fun onReady(youTubePlayer: YouTubePlayer) { // Ya está listo el player
+                            youTubePlayer.loadVideo(videoId,0f)
+                        }
+                    }
+                )
+
+                lifecycle.addObserver(binding.ytpyVideo)
 
             }catch (e: IOException) {
                 // Se lanza el fragment mostrando un error de conexión

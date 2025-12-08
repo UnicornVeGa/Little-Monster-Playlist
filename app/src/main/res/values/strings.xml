@@ -22,4 +22,51 @@
     <string name="genre_text_detail">Género: %1$s</string>
     <string name="song_has_off_video">Esta canción sí tiene video oficial :D</string>
     <string name="song_hasnt_off_video">Esta canción no tiene video oficial</string>
+    <string name="restablecer_text">¿Olvidaste tu contraseña? <b>Restablece aquí</b></string>
+    <string name="sesi_n_cerrada_exitosamente">Sesión cerrada exitosamente</string>
+
+    <string name="error_invalid_email">Error: El correo electrónico no tiene un formato correcto.</string>
+    <string name="error_wrong_password">Error: La contraseña no es válida.</string>
+    <string name="error_account_exists_different">Error: Una cuenta ya existe con el mismo correo, pero con diferentes datos de ingreso.</string>
+    <string name="error_email_in_use">Error: el correo electrónico ya está en uso con otra cuenta.</string>
+    <string name="error_token_expired">Error: La sesión ha expirado. Favor de ingresar nuevamente.</string>
+    <string name="error_user_not_found">Error: No existe el usuario con la información proporcionada.</string>
+    <string name="error_weak_password">La contraseña proporcionada es inválida.</string>
+    <string name="error_weak_password_details">La contraseña debe tener al menos 6 caracteres.</string>
+    <string name="error_no_network">Red no disponible o se interrumpió la conexión.</string>
+    <string name="error_default">Error. No se pudo autenticar exitosamente.</string>
+
+    <string name="error_email_required">Se requiere el correo</string>
+    <string name="error_email_invalid_format">El correo no tiene un formato válido</string>
+    <string name="error_password_required">Se requiere una contraseña</string>
+    <string name="error_password_min_length">La contraseña debe tener al menos 6 caracteres</string>
+
+    <string name="auth_success">Autenticación exitosa</string>
+    <string name="auth_error_general">Error. No se pudo autenticar exitosamente.</string>
+
+    <string name="user_created_success">¡Usuario creado exitosamente!</string>
+
+    <string name="reset_password_title">Restablecer contraseña</string>
+    <string name="reset_password_message">Ingrese su correo para recibir el enlace de restablecimiento</string>
+    <string name="reset_password_send">Enviar</string>
+    <string name="reset_password_cancel">Cancelar</string>
+    <string name="reset_password_success">El enlace para restablecer la contraseña ha sido enviado</string>
+    <string name="reset_password_failure">No se ha podido enviar el mensaje. Intente nuevamente.</string>
+    <string name="reset_password_invalid_email">Favor de ingresar una dirección de correo válida</string>
+    <string name="little">Little</string>
+    <string name="monster">Monster</string>
+    <string name="fan_playlist">Fan Playlist</string>
+    <string name="email_text">Correo electrónico</string>
+    <string name="password_text">Contraseña</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="my_name">© Cinthya Vélez Grande</string>
+    <string name="welcome">Bienvenid@</string>
+    <string name="little_monster">Little Monster</string>
+    <string name="correo_del_usuario">correo@del.usuario</string>
+    <string name="press_image_lg">Presiona a Lady Gaga</string>
+    <string name="go_to_songs_list">Ir al listado de mis canciones</string>
+    <string name="exit_session">Cerrar sesión</string>
+
+
 </resources>
